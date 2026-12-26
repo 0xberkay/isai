@@ -1,0 +1,43 @@
+[project]
+name = "isai"
+version = "0.1.0"
+description = "Bir görselin yapay zekâ üretimi olup olmadığını yerelde, birden çok kanıtla inceler"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+  "torch>=2.9",
+  "torchvision",
+  "transformers>=5.15",
+  "sentence-transformers[image]>=6.1",
+  "timm",
+  "peft",
+  "safetensors",
+  "huggingface-hub",
+  "numpy",
+  "scipy",
+  "opencv-python-headless",
+  "pillow>=11",
+  "pillow-heif",
+  "c2pa-python>=0.39",
+  "fastapi",
+  "uvicorn[standard]",
+  "python-multipart",
+  "httpx",
+  "onnxruntime>=1.32.0",
+  "playwright>=1.66.1",
+]
+
+[project.scripts]
+isai = "isai.cli:main"
+
+[dependency-groups]
+dev = ["pytest", "scikit-learn"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["isai"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
