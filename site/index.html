@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>isai · görsel yapay zekâ mı?</title>
+<link rel="icon" href="/icon.svg">
+<link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+<canvas id="rain" aria-hidden="true"></canvas>
+<section id="intro" aria-labelledby="intro-title">
+  <canvas aria-hidden="true"></canvas>
+  <button class="orb" data-pick="real" type="button">Gerçek</button>
+  <button class="orb" data-pick="fake" type="button">Yalan</button>
+  <h2 id="intro-title">Gerçek mi, yalan mı?</h2>
+  <button id="skip" type="button">Sahneyi geç</button>
+</section>
+<header class="bar">
+  <div class="brand">
+    <h1>isai</h1>
+    <span class="tagline">görsel yapay zekâ mı?</span>
+  </div>
+  <p id="status" class="status" role="status" aria-live="polite">başlatılıyor…</p>
+  <div class="actions">
+    <button id="pick" class="btn btn--primary" type="button">Dosya seç</button>
+    <button id="shot" class="btn" type="button">Ekrandan al</button>
+    <form id="link">
+      <label class="hidden" for="url">Görsel adresi</label>
+      <input id="url" class="field" type="text" inputmode="url" placeholder="Görsel adresi yapıştır" autocomplete="off" spellcheck="false">
+      <button class="btn" type="submit">İncele</button>
+    </form>
+  </div>
+  <input id="file" type="file" accept="image/*,.heic,.heif,.avif" multiple hidden>
+</header>
+
+<main id="main" data-state="empty">
+  <section class="table" aria-label="Görsel">
+    <div id="stage">
+      <div id="invite">
+        <p class="big">Görseli buraya bırak</p>
+        <p class="invite-lead">Ekran görüntüsünü Ctrl+V ile yapıştırabilir, adresini verebilir ya da “Ekrandan al” ile alan seçebilirsin. Birden çok dosya seçersen sırayla incelenir.</p>
+        <p class="invite-note">Yerel inceleme bu bilgisayarda yapılır. Resmî doğrulama için görsel otomatik olarak OpenAI Verify ve Google SynthID sitelerine yüklenir (kapatmak için .env: ISAI_OFFICIAL_AUTO=0).</p>
+        <ul class="caps">
+          <li><strong>Dosya kaydı</strong><span>C2PA, EXIF, XMP, IPTC, PNG metin alanları, kamera bilgisi</span></li>
+          <li><strong>Filigran</strong><span>SynthID, Stable Diffusion/FLUX, Nova Canvas, ByteDance, görünür logolar</span></li>
+          <li><strong>Pikseller</strong><span>7 sınıflandırıcı, ekran görüntüsündeki fotoğrafları ayırma, alan seçme</span></li>
+        </ul>
+      </div>
+      <figure id="figure" hidden>
+        <img id="view" alt="İncelenen görsel" draggable="false">
+        <div id="boxes"></div>
+        <div id="selection" hidden></div>
+      </figure>
+    </div>
+    <div id="tools" hidden>
+      <div id="layers" class="segmented" role="group" aria-label="Katman"></div>
+      <div class="tools-right">
+        <button id="uncrop" class="btn" type="button" hidden>Bütün görsele dön</button>
+        <button id="crop" class="btn" type="button" aria-pressed="false">Alan seç</button>
+      </div>
+    </div>
+    <p id="finding" class="finding" hidden></p>
+    <p id="hint"></p>
+  </section>
+  <section id="report" aria-live="polite" aria-label="İnceleme sonucu"></section>
+</main>
+
+<nav id="strip" aria-label="Bu oturumda incelenenler" hidden></nav>
+<div id="drop" hidden aria-hidden="true"><p>Bırak, bitlerine ayırayım</p></div>
+<script src="/src/app.js" type="module"></script>
+</body>
+</html>
