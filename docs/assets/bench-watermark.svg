@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 544" width="760" height="544" role="img" aria-label="Filigran ve desen tespiti tablosu">
+
+<style>
+  .bg{fill:#fcfcfb} .t1{fill:#0b0b0b} .t2{fill:#52514e} .t3{fill:#8a8984}
+  .grid{stroke:#e6e5e0} .card{fill:#f3f2ee;stroke:#e1e0da} .lo{fill:#c9c8c2}
+  .acc{fill:#168a47} .accs{stroke:#168a47} .accbg{fill:#e7f5ec;stroke:#168a47}
+  .onacc{fill:#fcfbf8}
+  .red{fill:#d9484f} .redbg{fill:#fbeaea;stroke:#d9484f}
+  .amber{fill:#b9770e} .amberbg{fill:#fbf2e0;stroke:#b9770e}
+  .blue{fill:#2a78d6}
+  .line{stroke:#8a8984} .ar{fill:#8a8984}
+  @media (prefers-color-scheme: dark){
+    .bg{fill:#141916} .t1{fill:#f0efec} .t2{fill:#c3c2b7} .t3{fill:#8f8e86}
+    .grid{stroke:#2a322d} .card{fill:#1c231f;stroke:#2e3a33} .lo{fill:#4a544e}
+    .acc{fill:#3bea77} .accs{stroke:#3bea77} .accbg{fill:#12301f;stroke:#3bea77}
+    .onacc{fill:#141916}
+    .red{fill:#ff6270} .redbg{fill:#3a171b;stroke:#ff6270}
+    .amber{fill:#f5b847} .amberbg{fill:#332810;stroke:#f5b847}
+    .blue{fill:#3987e5}
+    .line{stroke:#8f8e86} .ar{fill:#8f8e86}
+  }
+  text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+</style>
+<rect class="bg" width="760" height="544" rx="12"/>
+<text class="t1" x="24" y="38" font-size="19" font-weight="650">Filigran ve desen tespiti</text>
+<text class="t2" x="24" y="62" font-size="13">Uygulamanın tamamıyla bulunan görseller · set başına 40 görsel, gerçek fotoğrafta 117</text>
+<text class="t2" x="343" y="104" font-size="12" font-weight="600" text-anchor="middle">Orijinal</text>
+<text class="t2" x="503" y="104" font-size="12" font-weight="600" text-anchor="middle">Web</text>
+<text class="t2" x="663" y="104" font-size="12" font-weight="600" text-anchor="middle">Kırpma + web</text>
+<line class="grid" x1="24" x2="736" y1="116" y2="116" stroke-width="1"/>
+<text class="t1" x="24" y="160" font-size="13" font-weight="500">Gemini 3.1 Flash Image</text>
+<rect class="acc" x="270" y="132" width="146" height="46" rx="10" stroke-width="1.2"/>
+<text class="onacc" x="343" y="161" font-size="15" font-weight="650" text-anchor="middle">40/40</text>
+<rect class="acc" x="430" y="132" width="146" height="46" rx="10" stroke-width="1.2"/>
+<text class="onacc" x="503" y="161" font-size="15" font-weight="650" text-anchor="middle">40/40</text>
+<rect class="acc" x="590" y="132" width="146" height="46" rx="10" stroke-width="1.2"/>
+<text class="onacc" x="663" y="161" font-size="15" font-weight="650" text-anchor="middle">37/40</text>
+<text class="t1" x="24" y="216" font-size="13" font-weight="500">Nano Banana Pro</text>
+<rect class="acc" x="270" y="188" width="146" height="46" rx="10" stroke-width="1.2"/>
+<text class="onacc" x="343" y="217" font-size="15" font-weight="650" text-anchor="middle">40/40</text>
+<rect class="acc" x="430" y="188" width="146" height="46" rx="10" stroke-width="1.2"/>
+<text class="onacc" x="503" y="217" font-size="15" font-weight="650" text-anchor="middle">40/40</text>
+<rect class="accbg" x="590" y="188" width="146" height="46" rx="10" stroke-width="1.2"/>
+<text class="t1" x="663" y="217" font-size="15" font-weight="650" text-anchor="middle">30/40</text>
+<text class="t1" x="24" y="272" font-size="13" font-weight="500">GPT Image 2 (*)</text>
+<rect class="acc" x="270" y="244" width="146" height="46" rx="10" stroke-width="1.2"/>
+<text class="onacc" x="343" y="273" font-size="15" font-weight="650" text-anchor="middle">40/40</text>
+<rect class="acc" x="430" y="244" width="146" height="46" rx="10" stroke-width="1.2"/>
+<text class="onacc" x="503" y="273" font-size="15" font-weight="650" text-anchor="middle">40/40</text>
+<rect class="acc" x="590" y="244" width="146" height="46" rx="10" stroke-width="1.2"/>
+<text class="onacc" x="663" y="273" font-size="15" font-weight="650" text-anchor="middle">36/40</text>
+<text class="t1" x="24" y="328" font-size="13" font-weight="500">GPT Image 1</text>
+<rect class="acc" x="270" y="300" width="146" height="46" rx="10" stroke-width="1.2"/>
+<text class="onacc" x="343" y="329" font-size="15" font-weight="650" text-anchor="middle">40/40</text>
+<rect class="acc" x="430" y="300" width="146" height="46" rx="10" stroke-width="1.2"/>
+<text class="onacc" x="503" y="329" font-size="15" font-weight="650" text-anchor="middle">39/40</text>
+<rect class="card" x="590" y="300" width="146" height="46" rx="10" stroke-width="1.2"/>
+<text class="t3" x="663" y="329" font-size="15" font-weight="650" text-anchor="middle">0/40</text>
+<text class="t1" x="24" y="384" font-size="13" font-weight="500">Qwen-Image 2.1 †</text>
+<rect class="card" x="270" y="356" width="146" height="46" rx="10" stroke-width="1.2"/>
+<text class="t3" x="343" y="385" font-size="15" font-weight="650" text-anchor="middle">0/40</text>
+<rect class="card" x="430" y="356" width="146" height="46" rx="10" stroke-width="1.2"/>
+<text class="t3" x="503" y="385" font-size="15" font-weight="650" text-anchor="middle">0/40</text>
+<rect class="card" x="590" y="356" width="146" height="46" rx="10" stroke-width="1.2"/>
+<text class="t3" x="663" y="385" font-size="15" font-weight="650" text-anchor="middle">0/40</text>
+<text class="t1" x="24" y="440" font-size="13" font-weight="600">Gerçek fotoğraf · yanlış alarm</text>
+<rect class="card" x="270" y="412" width="146" height="46" rx="10" stroke-width="1.2"/>
+<text class="t3" x="343" y="441" font-size="15" font-weight="650" text-anchor="middle">0/117</text>
+<rect class="card" x="430" y="412" width="146" height="46" rx="10" stroke-width="1.2"/>
+<text class="t3" x="503" y="441" font-size="15" font-weight="650" text-anchor="middle">0/117</text>
+<rect class="card" x="590" y="412" width="146" height="46" rx="10" stroke-width="1.2"/>
+<text class="t3" x="663" y="441" font-size="15" font-weight="650" text-anchor="middle">0/117</text>
+<text class="t3" x="24" y="492" font-size="11.5">(*) Desen bu veri setinden çıkarıldığı için iyimser olabilir.  † Qwen-Image 2.1'de desen yok; 0/40 yanlış eşleşmedir.</text>
+<text class="t3" x="24" y="512" font-size="11.5">Eşik (güç &lt; 8,5) bu gerçek fotoğraflara bakılarak seçildi; 0/117 bağımsız bir test değildir.</text>
+</svg>

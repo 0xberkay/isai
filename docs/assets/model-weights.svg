@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 404" width="760" height="404" role="img" aria-label="Ortak puandaki model payları">
+
+<style>
+  .bg{fill:#fcfcfb} .t1{fill:#0b0b0b} .t2{fill:#52514e} .t3{fill:#8a8984}
+  .grid{stroke:#e6e5e0} .card{fill:#f3f2ee;stroke:#e1e0da} .lo{fill:#c9c8c2}
+  .acc{fill:#168a47} .accs{stroke:#168a47} .accbg{fill:#e7f5ec;stroke:#168a47}
+  .onacc{fill:#fcfbf8}
+  .red{fill:#d9484f} .redbg{fill:#fbeaea;stroke:#d9484f}
+  .amber{fill:#b9770e} .amberbg{fill:#fbf2e0;stroke:#b9770e}
+  .blue{fill:#2a78d6}
+  .line{stroke:#8a8984} .ar{fill:#8a8984}
+  @media (prefers-color-scheme: dark){
+    .bg{fill:#141916} .t1{fill:#f0efec} .t2{fill:#c3c2b7} .t3{fill:#8f8e86}
+    .grid{stroke:#2a322d} .card{fill:#1c231f;stroke:#2e3a33} .lo{fill:#4a544e}
+    .acc{fill:#3bea77} .accs{stroke:#3bea77} .accbg{fill:#12301f;stroke:#3bea77}
+    .onacc{fill:#141916}
+    .red{fill:#ff6270} .redbg{fill:#3a171b;stroke:#ff6270}
+    .amber{fill:#f5b847} .amberbg{fill:#332810;stroke:#f5b847}
+    .blue{fill:#3987e5}
+    .line{stroke:#8f8e86} .ar{fill:#8f8e86}
+  }
+  text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+</style>
+<rect class="bg" width="760" height="404" rx="12"/>
+<text class="t1" x="24" y="38" font-size="19" font-weight="650">Ortak puandaki model payları</text>
+<text class="t2" x="24" y="62" font-size="13">Kalibre ağırlıkların toplamı 1,299; göreli pay yüzde. İki model ölçümde katkı vermediği için 0.</text>
+<line class="grid" x1="190" x2="190" y1="80" y2="358" stroke-width="1"/>
+<text class="t3" x="190" y="376" font-size="11" text-anchor="middle">0%</text>
+<line class="grid" x1="363.33" x2="363.33" y1="80" y2="358" stroke-width="1"/>
+<text class="t3" x="363.33" y="376" font-size="11" text-anchor="middle">10%</text>
+<line class="grid" x1="536.66" x2="536.66" y1="80" y2="358" stroke-width="1"/>
+<text class="t3" x="536.66" y="376" font-size="11" text-anchor="middle">20%</text>
+<line class="grid" x1="709.99" x2="709.99" y1="80" y2="358" stroke-width="1"/>
+<text class="t3" x="709.99" y="376" font-size="11" text-anchor="middle">30%</text>
+<text class="t1" x="178" y="104.5" font-size="13" font-weight="500" text-anchor="end">Perception Encoder</text>
+<path class="acc" d="M190,91 h448.9246999999999 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-448.9246999999999 z"/>
+<text class="t1" x="646.9246999999999" y="104.5" font-size="12" font-weight="650">25,9%</text>
+<text class="t1" x="178" y="134.5" font-size="13" font-weight="500" text-anchor="end">OpenCV izleri</text>
+<path class="acc" d="M190,121 h372.6595 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-372.6595 z"/>
+<text class="t1" x="570.6595" y="134.5" font-size="12" font-weight="650">21,6%</text>
+<text class="t1" x="178" y="164.5" font-size="13" font-weight="500" text-anchor="end">Detectra</text>
+<path class="acc" d="M190,151 h291.1944 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-291.1944 z"/>
+<text class="t1" x="489.1944" y="164.5" font-size="12" font-weight="650">16,8%</text>
+<text class="t1" x="178" y="194.5" font-size="13" font-weight="500" text-anchor="end">OpenFake metin/ekran</text>
+<path class="acc" d="M190,181 h194.12959999999998 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-194.12959999999998 z"/>
+<text class="t1" x="392.1296" y="194.5" font-size="12" font-weight="650">11,2%</text>
+<text class="t1" x="178" y="224.5" font-size="13" font-weight="500" text-anchor="end">OpenFake SwinV2</text>
+<path class="acc" d="M190,211 h190.66299999999998 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-190.66299999999998 z"/>
+<text class="t1" x="388.663" y="224.5" font-size="12" font-weight="650">11,0%</text>
+<text class="t1" x="178" y="254.5" font-size="13" font-weight="500" text-anchor="end">Smaug</text>
+<path class="acc" d="M190,241 h187.19639999999998 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-187.19639999999998 z"/>
+<text class="t1" x="385.1964" y="254.5" font-size="12" font-weight="650">10,8%</text>
+<text class="t1" x="178" y="284.5" font-size="13" font-weight="500" text-anchor="end">Community Forensics</text>
+<path class="acc" d="M190,271 h48.532399999999996 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-48.532399999999996 z"/>
+<text class="t1" x="246.5324" y="284.5" font-size="12" font-weight="650">2,8%</text>
+<text class="t3" x="178" y="314.5" font-size="13" font-weight="400" text-anchor="end">Haywoodsloan SwinV2</text>
+<circle class="lo" cx="195" cy="310" r="3"/>
+<text class="t3" x="205" y="314.5" font-size="12">0%</text>
+<text class="t3" x="178" y="344.5" font-size="13" font-weight="400" text-anchor="end">Ateeqq SigLIP</text>
+<circle class="lo" cx="195" cy="340" r="3"/>
+<text class="t3" x="205" y="344.5" font-size="12">0%</text>
+<text class="t3" x="24" y="392" font-size="11">Göreli pay = ağırlık / 1,2993. 0 ağırlıklı iki model bilgi olarak gösterilir; yuvarlama toplamı %100'ü aşabilir.</text>
+</svg>
