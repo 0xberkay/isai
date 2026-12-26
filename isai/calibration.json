@@ -1,0 +1,23 @@
+{
+  "clip": 10,
+  "weights": {
+    "smaug": 0.1404,
+    "openfake": 0.1426,
+    "openfake_text": 0.1453,
+    "detectra": 0.2181,
+    "haywoodsloan": 0.0,
+    "commfor": 0.0365,
+    "ateeqq": 0.0,
+    "pe": 0.3364,
+    "forensic": 0.28
+  },
+  "bias": 2.3897,
+  "high": 0.7,
+  "low": 0.45,
+  "objection": {
+    "smaug": 2.2,
+    "openfake": 2.2,
+    "openfake_text": 2.2,
+    "detectra": 4.91
+  }
+}

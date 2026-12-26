@@ -1,0 +1,1 @@
+Kaynak: https://github.com/Rinne414/SynthID-detector @ 1ea506e3bebd48cd32874fc31427903e5a75aa75 (MIT). pattern_detector/ ve docs/patterns.* değiştirilmeden alındı; build.py alınmadı.

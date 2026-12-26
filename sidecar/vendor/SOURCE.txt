@@ -1,0 +1,1 @@
+Kaynak: https://github.com/s-gehring/ai-watermark-addon @ 0999cc4e8a3b65648da15b85e8ebdc26c26153b5 (MIT). Dosyalar değiştirilmeden alındı.
