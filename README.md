@@ -10,7 +10,7 @@
   <img alt="API: FastAPI" src="https://img.shields.io/badge/API-FastAPI-009688?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white">
   <img alt="Arayüz: Vite + three.js" src="https://img.shields.io/badge/aray%C3%BCz-Vite%20%2B%20three.js-6a3ff2?style=for-the-badge&amp;logo=threedotjs&amp;logoColor=white">
   <img alt="Çalışma: yerel" src="https://img.shields.io/badge/%C3%A7al%C4%B1%C5%9Fma-yerel-46d17a?style=for-the-badge">
-  <img alt="Lisans: model ağırlıkları CC BY-NC 4.0" src="https://img.shields.io/badge/lisans-NC%20a%C4%9F%C4%B1rl%C4%B1klar-orange?style=for-the-badge">
+  <img alt="Lisans: CC BY-NC 4.0" src="https://img.shields.io/badge/lisans-CC%20BY--NC%204.0-orange?style=for-the-badge">
 </p>
 
 <p align="center">
@@ -312,5 +312,7 @@ Depo düzeni:
 | `docs/assets/` | README görselleri, grafikleri ve demo GIF'i |
 
 ## Lisanslar ve kaynaklar
+
+Bu depodaki özgün kod ve dokümantasyon **[CC BY-NC 4.0](LICENSE)** (Attribution-NonCommercial 4.0 International) lisansı altındadır; ticari kullanıma kapalıdır. Üçüncü taraf bileşenler kendi lisanslarını korur.
 
 Filigran dedektörleri [ai-watermark-addon](https://github.com/s-gehring/ai-watermark-addon) projesinden (MIT) alınmıştır; bkz. `sidecar/vendor/`. SynthID Finder [Rinne414/SynthID-detector](https://github.com/Rinne414/SynthID-detector) projesinden (MIT) alınmıştır; bkz. `isai/watermark/finder/`. OpenFake ve Detectra ağırlıkları **CC BY-NC 4.0**'dır, `pe_head.npz` ve `forensic.npz` de OpenFake görselleriyle eğitildi: proje bu modellerle ticari amaçla kullanılamaz. Yazı tipi Archivo'dur (SIL OFL). Arayüzdeki kod yağmuru three.js (MIT) ile çizilir.

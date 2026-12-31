@@ -1,6 +1,7 @@
 [project]
 name = "isai"
 version = "0.1.0"
+license = "CC-BY-NC-4.0"
 description = "Bir görselin yapay zekâ üretimi olup olmadığını yerelde, birden çok kanıtla inceler"
 requires-python = ">=3.12,<3.14"
 dependencies = [
