@@ -5,26 +5,43 @@
 <h1 align="center">isai</h1>
 
 <p align="center">
+  <a href="README.md"><img src="https://img.shields.io/badge/T%C3%BCrk%C3%A7e-46d17a?style=for-the-badge" alt="Türkçe"></a>
+  <img alt="Python: 3.12+" src="https://img.shields.io/badge/python-3.12%2B-3776ab?style=for-the-badge&amp;logo=python&amp;logoColor=white">
+  <img alt="API: FastAPI" src="https://img.shields.io/badge/API-FastAPI-009688?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white">
+  <img alt="Arayüz: Vite + three.js" src="https://img.shields.io/badge/aray%C3%BCz-Vite%20%2B%20three.js-6a3ff2?style=for-the-badge&amp;logo=threedotjs&amp;logoColor=white">
+  <img alt="Çalışma: yerel" src="https://img.shields.io/badge/%C3%A7al%C4%B1%C5%9Fma-yerel-46d17a?style=for-the-badge">
+  <img alt="Lisans: model ağırlıkları CC BY-NC 4.0" src="https://img.shields.io/badge/lisans-NC%20a%C4%9F%C4%B1rl%C4%B1klar-orange?style=for-the-badge">
+</p>
+
+<p align="center">
   <strong>Bir görselin yapay zekâ üretimi olup olmadığını kendi bilgisayarında, birden çok kanıtla inceler.</strong><br>
   <sub>dosya kaydı · metadata · filigran · 9 model · ekran görüntüsü ayrıştırma</sub>
 </p>
 
 <p align="center">
-  <img src="docs/assets/home.png" alt="isai ana ekranı: siyah zemin üzerinde fosfor yeşili kod yağmuru ve Görseli buraya bırak başlığı" width="760">
+  <img src="docs/assets/home.png" alt="isai ana ekranı: siyah zemin üzerinde fosfor yeşili kod yağmuru ve Görseli buraya bırak başlığı" width="820">
 </p>
 
-Görseli sürükle, `Ctrl+V` ile yapıştır, adresini yaz ya da **Ekrandan al** ile alan seç. isai aynı görsel üzerinde dosya kaydını, metadata'yı, görünmez filigranları, 9 bağımsız modeli ve OpenCV izlerini birlikte değerlendirip tek bir sonuca indirger. İnceleme bu bilgisayarda yapılır; görsel yalnızca sonuç ekranındaki **Resmî doğrulama** bölümü kullanılırsa dışarı çıkar (otomatik yüklemeyi kapatmak için `.env` içinde `ISAI_OFFICIAL_AUTO=0`).
+Görseli sürükle, `Ctrl+V` ile yapıştır, adresini yaz ya da **Ekrandan al** ile alan seç. isai aynı görsel üzerinde dosya kaydını, metadata'yı, görünmez filigranları, 9 bağımsız modeli ve OpenCV izlerini birlikte değerlendirip tek bir sonuca indirger. İnceleme bu bilgisayarda yapılır; görsel yalnızca sonuç ekranındaki **Resmî doğrulama** bölümü kullanılırsa dışarı çıkar.
 
-## Neden isai
+> **Yerelde çalışır, kesin hüküm vermez.** API ve arayüz aynı makinede koşar. Sonuç bir kanıt değerlendirmesidir; otomatik yüklemeyi kapatmak için `.env` içine `ISAI_OFFICIAL_AUTO=0` yaz.
 
-- **Yerelde ve tek ekranda.** API ve arayüz aynı makinede çalışır; sonuç görsel başına ortalama 1 saniyede, en fazla 5 saniyede gelir.
-- **Açık işaretler model tahminini ezer.** C2PA imzası, üretici kaydı, XMP/PNG metni veya bulunan bir filigran varsa sonucu doğrudan o belirler; yokluğu gerçeklik kanıtı sayılmaz.
-- **9 model, kalibre tek puan.** Smaug, OpenFake'un iki sürümü, Detectra, Haywoodsloan, Community Forensics, Ateeqq, Perception Encoder ve OpenCV karar ağaçları ayrı ayrı oy verir. 7'si ağırlıklı puana katılır, 2'si yalnızca bilgi olarak gösterilir.
-- **Ekran görüntüsünü anlar.** Ekran görüntüsündeki fotoğrafları kendisi ayırır, her birini ayrı puanlar; en yüksek puanlı fotoğraf sonucu belirler. İstersen elle alan da seçebilirsin.
-- **Canlı üç boyutlu arayüz.** Açılışta three.js ile çizilen **Gerçek mi, yalan mı?** sahnesi, bırakılan görseli kendi bitlerine ayırıp yeniden birleştirir. WebGL yoksa veya sistemde azaltılmış hareket açıksa arayüz efektsiz çalışır.
-- **Ağırlıklar sabit ve denetlenebilir.** Modeller sabit revizyonlarda `safetensors`/ONNX olarak indirilir; depolardan kod çalıştırılmaz.
+## Demo
+
+<p align="center">
+  <img src="docs/assets/demo.gif" alt="isai tanıtımı: açılış sahnesinde Yalan küresine tıklanıyor, görsel yükleniyor, bitlerine ayrılıyor ve sonuç ekranı model oylarıyla açılıyor" width="860">
+  <br>
+  <sub><strong>Açılıştan sonuca</strong> — çalışan arayüzden alınan karelerle 10 saniyelik akış.</sub>
+</p>
 
 ## Ekran görüntüleri
+
+<p align="center">
+  <a href="docs/assets/intro.jpg">Açılış sahnesi</a> ·
+  <a href="docs/assets/home.png">Ana ekran</a> ·
+  <a href="docs/assets/report.png">Sonuç ekranı</a> ·
+  <a href="docs/assets/mobile.webp">Mobil</a>
+</p>
 
 <p align="center">
   <img src="docs/assets/intro.jpg" alt="isai açılış sahnesi: mercek başlı bir figür, avuçlarında gerçek için cam küre ve yalan için piksellerden küre tutuyor" width="720">
@@ -43,6 +60,15 @@ Görseli sürükle, `Ctrl+V` ile yapıştır, adresini yaz ya da **Ekrandan al**
   <br>
   <sub>Telefon genişliğinde düzen tek sütuna iner.</sub>
 </p>
+
+## Neden isai
+
+- **Yerelde ve tek ekranda.** API ve arayüz aynı makinede çalışır; sonuç görsel başına ortalama 1 saniyede, en fazla 5 saniyede gelir.
+- **Açık işaretler model tahminini ezer.** C2PA imzası, üretici kaydı, XMP/PNG metni veya bulunan bir filigran varsa sonucu doğrudan o belirler; yokluğu gerçeklik kanıtı sayılmaz.
+- **9 model, kalibre tek puan.** Smaug, OpenFake'un iki sürümü, Detectra, Haywoodsloan, Community Forensics, Ateeqq, Perception Encoder ve OpenCV karar ağaçları ayrı ayrı oy verir. 7'si ağırlıklı puana katılır, 2'si yalnızca bilgi olarak gösterilir.
+- **Ekran görüntüsünü anlar.** Ekran görüntüsündeki fotoğrafları kendisi ayırır, her birini ayrı puanlar; en yüksek puanlı fotoğraf sonucu belirler. İstersen elle alan da seçebilirsin.
+- **Canlı üç boyutlu arayüz.** Açılışta three.js ile çizilen **Gerçek mi, yalan mı?** sahnesi, bırakılan görseli kendi bitlerine ayırıp yeniden birleştirir. WebGL yoksa veya sistemde azaltılmış hareket açıksa arayüz efektsiz çalışır.
+- **Ağırlıklar sabit ve denetlenebilir.** Modeller sabit revizyonlarda `safetensors`/ONNX olarak indirilir; depolardan kod çalıştırılmaz.
 
 ## Neye bakar
 
@@ -264,6 +290,15 @@ bun build sidecar/worker.ts --target=node --outfile=isai/watermark/worker.mjs
 cd site && npm run build
 ```
 
+README görsellerini yenile:
+
+```sh
+# Demo GIF'i: API ve arayüz açıkken (./run.sh) arayüzden kare kare alır.
+xvfb-run -a .venv/bin/python scripts/make_demo_gif.py
+```
+
+Betik Playwright ile açılış sahnesini, görsel yüklemeyi ve sonuç ekranını kaydeder; kareleri `docs/assets/demo.gif` olarak birleştirir (`--image`, `--width`, `--fps` ile değiştirilebilir). Masaüstü oturumu varsa `xvfb-run` olmadan da çalışır.
+
 Depo düzeni:
 
 | Yol | İçerik |
@@ -272,10 +307,10 @@ Depo düzeni:
 | `isai/watermark/finder/` | SynthID Finder (MIT) |
 | `site/` | Vite + three.js arayüzü |
 | `sidecar/` | Filigran çalışanı (`worker.ts` → `isai/watermark/worker.mjs`) |
-| `scripts/` | Veri toplama, eğitim ve kalibrasyon |
+| `scripts/` | Veri toplama, eğitim, kalibrasyon ve README demo GIF'i |
 | `tests/` | 43 pytest testi |
-| `docs/assets/` | README görselleri ve grafikleri |
+| `docs/assets/` | README görselleri, grafikleri ve demo GIF'i |
 
-## Lisanslar
+## Lisanslar ve kaynaklar
 
 Filigran dedektörleri [ai-watermark-addon](https://github.com/s-gehring/ai-watermark-addon) projesinden (MIT) alınmıştır; bkz. `sidecar/vendor/`. SynthID Finder [Rinne414/SynthID-detector](https://github.com/Rinne414/SynthID-detector) projesinden (MIT) alınmıştır; bkz. `isai/watermark/finder/`. OpenFake ve Detectra ağırlıkları **CC BY-NC 4.0**'dır, `pe_head.npz` ve `forensic.npz` de OpenFake görselleriyle eğitildi: proje bu modellerle ticari amaçla kullanılamaz. Yazı tipi Archivo'dur (SIL OFL). Arayüzdeki kod yağmuru three.js (MIT) ile çizilir.
